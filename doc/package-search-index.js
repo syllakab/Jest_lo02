@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"controleur"},{"l":"modele.carte"},{"l":"modele.jeu"},{"l":"modele.joueur"},{"l":"modele.score"},{"l":"modele.strategie"},{"l":"modele.variante"},{"l":"vue"}];updateSearchResults();
